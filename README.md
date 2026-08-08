@@ -116,6 +116,20 @@ Without Ghidra offsets or propbag reclaim (RC13 in getter), no `read8` → no `a
 
 ---
 
+## Completing the chain — public release required
+
+If you finish what this POC starts — a **working CACHE UAF path on 13.50+ with read8 / read primitives, verified offsets, addrof, or full userland ARW** — and you want to share it with the community **building on this research**, you **must**:
+
+1. **Publish it publicly** — open GitHub/GitLab repo, or a clearly public fork/PR to this project. No private dumps, paywalled files, or “DM for exploit” distribution if you are contributing a completion meant for others to use.
+2. **Ship a license with the code** — include a `LICENSE` file in the same repo/release. Use a **permissive open-source license** so others can study, run, and build on it (e.g. **MIT**, **Apache-2.0**, or **BSD-2-Clause**). State the license in the README and keep third-party notices if you embed ntfargo or other upstream code.
+3. **Document what you verified** — target firmware, WebKit/build if known, offset source (Ghidra notes, symbols), and how to reproduce read8 on hardware.
+
+Submissions that are **secret, commercial-only, or license-incompatible** with public research use do not belong in the “community completion” path for this project. Researchers who prefer to keep a full chain private may do so on their own terms, but **this repo’s intent is open, reproducible progress** — completions offered here should match that.
+
+**Suggested workflow:** fork → implement read8/overrides → open PR or link a public repo in an issue → include `LICENSE` + offset notes + PS4 test logs.
+
+---
+
 ## References
 
 - [ntfargo/CSSFontFace-Exploit](https://github.com/ntfargo/CSSFontFace-Exploit)
@@ -131,4 +145,6 @@ Authorized security research on hardware you own only. Not a jailbreak or comple
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+This research POC is released under the **MIT License** — see [LICENSE](LICENSE).
+
+**Contributors who complete read8 / offsets / ARW** and publish that work for others to use should apply the same or another **OSI-approved permissive license** to their release and include it alongside the code. Do not contribute completion artifacts to the public chain without a clear license file.
